@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#394a3b" stroke-width="2"/>
+    </marker>
+    <style>
+      .box { fill: #f5f2e8; stroke: #536b4f; stroke-width: 3; rx: 18; }
+      .title { font: 700 26px sans-serif; fill: #203326; }
+      .text { font: 20px sans-serif; fill: #203326; }
+      .small { font: 17px sans-serif; fill: #394a3b; }
+      .line { fill: none; stroke: #394a3b; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#fbfaf5"/>
+  <text x="600" y="58" text-anchor="middle" class="title">Terrón — arquitectura de voz</text>
+
+  <rect x="410" y="95" width="380" height="75" class="box"/>
+  <text x="600" y="127" text-anchor="middle" class="title">Persona que llama</text>
+  <text x="600" y="152" text-anchor="middle" class="small">Llamada PSTN</text>
+
+  <rect x="410" y="215" width="380" height="85" class="box"/>
+  <text x="600" y="250" text-anchor="middle" class="title">Número Twilio</text>
+  <text x="600" y="278" text-anchor="middle" class="small">Webhook firmado → FastAPI /voice</text>
+
+  <rect x="410" y="355" width="380" height="100" class="box"/>
+  <text x="600" y="392" text-anchor="middle" class="title">Conversation Relay</text>
+  <text x="600" y="423" text-anchor="middle" class="small">STT · TTS · turnos · interrupciones</text>
+
+  <rect x="410" y="510" width="380" height="100" class="box"/>
+  <text x="600" y="548" text-anchor="middle" class="title">FastAPI /ws</text>
+  <text x="600" y="578" text-anchor="middle" class="small">Memoria solo durante la llamada</text>
+
+  <rect x="55" y="515" width="280" height="90" class="box"/>
+  <text x="195" y="551" text-anchor="middle" class="title">Gemini API</text>
+  <text x="195" y="580" text-anchor="middle" class="small">Triage y llamadas a herramientas</text>
+
+  <rect x="865" y="515" width="280" height="90" class="box"/>
+  <text x="1005" y="551" text-anchor="middle" class="title">Herramientas</text>
+  <text x="1005" y="580" text-anchor="middle" class="small">Guía de suelo · SMS protegido</text>
+
+  <rect x="865" y="655" width="280" height="70" class="box"/>
+  <text x="1005" y="685" text-anchor="middle" class="title">Twilio Messages API</text>
+  <text x="1005" y="710" text-anchor="middle" class="small">Solo al número confirmado</text>
+
+  <path d="M600 170 L600 208" class="line"/>
+  <path d="M600 300 L600 348" class="line"/>
+  <path d="M600 455 L600 503" class="line"/>
+  <path d="M410 560 L343 560" class="line"/>
+  <path d="M790 560 L858 560" class="line"/>
+  <path d="M1005 610 L1005 648" class="line"/>
+
+  <text x="600" y="735" text-anchor="middle" class="small">Se requiere acceso Twilio elegible para probar Relay y SMS personalizados.</text>
+</svg>
